@@ -20,3 +20,5 @@ data/chunks_original/
 data/knowledge_graph/graph.graphml
 data/knowledge_graph/neo4j_import/
 data/knowledge_graph/llm_cache/
+app_backup.py
+.streamlit/secrets.toml
